@@ -1,0 +1,11 @@
+role,required_skills
+Data Analyst,"python,excel,statistics,data analysis"
+Web Developer,"html,css,javascript,frontend"
+Backend Developer,"python,django,api,databases"
+Machine Learning Engineer,"python,ml,sklearn,deep learning"
+AI Researcher,"python,mathematics,ml,research"
+Software Engineer,"python,java,oop,problem solving"
+Cybersecurity Analyst,"networking,security,linux,monitoring"
+DevOps Engineer,"linux,docker,ci/cd,cloud"
+Mobile App Developer,"java,kotlin,android"
+Cloud Engineer,"cloud,aws,azure,devops"
